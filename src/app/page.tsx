@@ -353,7 +353,7 @@ export default function Home() {
                     <span className="project-type">{project.type}</span>
                     <h3>{project.name}</h3>
                   </div>
-                  <span className="project-symbol">↗</span>
+                  <span className="project-symbol"></span>
                 </div>
 
                 <p className="project-description">{project.description}</p>
@@ -408,7 +408,7 @@ export default function Home() {
                     <h3>{cert.name}</h3>
                     <p>{cert.provider}</p>
                   </div>
-                  <span className="cert-arrow">↗</span>
+                  <span className="cert-arrow"></span>
                 </div>
               ))}
             </div>
