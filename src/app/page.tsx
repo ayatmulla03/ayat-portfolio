@@ -171,7 +171,7 @@ export default function Home() {
       <section id="home" className="hero section-dark">
         <div className="hero-inner">
           <div className="hero-topline reveal">
-            <span className="eyebrow">PORTFOLIO — 2026</span>
+            <span className="eyebrow">PORTFOLIO </span>
             <span className="location">MUMBAI, INDIA</span>
           </div>
 

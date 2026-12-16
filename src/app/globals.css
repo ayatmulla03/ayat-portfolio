@@ -1463,3 +1463,21 @@ button {
     font-size: 15px;
   }
 }
+/* Contact section: improve text contrast and readability */
+
+.contact-section .eyebrow.dark-eyebrow {
+  color: #29232a !important;
+  font-size: 13px !important;
+  opacity: 1 !important;
+}
+
+.contact-section .section-side-note {
+  color: #29232a !important;
+  font-size: 14px !important;
+  opacity: 1 !important;
+}
+
+.contact-section .contact-kicker {
+  color: #29232a !important;
+  font-size: 17px !important;
+}
